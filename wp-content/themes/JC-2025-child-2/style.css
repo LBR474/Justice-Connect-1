@@ -1,0 +1,273 @@
+
+/*
+Theme Name: Lock Justice Connect two
+Theme URI: https://justiceconnect.org.au/
+Description: Custom child theme for the Justice Connect homepage mimic.
+Author: Lock
+Template: twentytwentyfive
+Version: 1.0.0
+*/
+
+/* =================================
+   HEADER
+   ================================= */
+
+.jc-header {
+  min-height: 0 !important;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+/* Keep inner header groups compact */
+.jc-header > .wp-block-group {
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+  align-items: center;
+}
+
+.jc-search {
+  display: flex;
+  align-items: center;
+  padding-left: 18px;
+  margin-left: 18px;
+  max-height: 42px;
+}
+
+.jc-search-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px !important;
+  height: 42px !important;
+  min-width: 42px;
+  padding: 10px !important;
+  border: none !important;
+  border-radius: 50% !important;
+  background-color: #fcdcbb !important;
+  color: #244b45 !important;
+  cursor: pointer;
+  appearance: none;
+}
+
+/* =================================
+   FULL-WIDTH CONTENT
+   ================================= */
+
+main#wp--skip-link--target {
+  width: 100%;
+  max-width: none;
+  padding-inline: 0;
+}
+
+main#wp--skip-link--target > .entry-content {
+  width: 100%;
+  max-width: none;
+  padding-inline: 0;
+  margin-inline: 0;
+}
+
+main .wp-block-image.alignfull {
+  width: 100%;
+  max-width: none;
+  margin-inline: 0;
+}
+
+main .wp-block-image.alignfull img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* =================================
+   LOGO ANIMATION
+   ================================= */
+
+.jc-logo-stage {
+  position: relative;
+}
+
+.jc-announcement {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  visibility: hidden;
+  opacity: 0;
+}
+
+.jc-header-logo {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex: 0 0 auto;
+  width: 224px;
+  min-height: 100px;
+}
+
+.jc-header-logo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.jc-header-logo .jc-justice-net,
+.jc-header-logo .jc-justice-connect {
+  opacity: 0;
+}
+
+.jc-header-logo-placeholder {
+  visibility: visible;
+  margin-right: 50px;
+}
+
+.jc-hamburger {
+  display: none;
+}
+
+/* =================================
+   RESPONSIVE HERO IMAGES
+   ================================= */
+
+/* Desktop is the default */
+.jc-hero-tablet,
+.jc-hero-mobile {
+  display: none !important;
+}
+
+/* Tablet */
+@media (min-width: 601px) and (max-width: 1000px) {
+  .jc-hero-desktop {
+    display: none !important;
+  }
+
+  .jc-hero-tablet {
+    display: block !important;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .jc-hero-desktop {
+    display: none !important;
+  }
+
+  .jc-hero-mobile {
+    display: block !important;
+  }
+}
+
+/* =================================
+   RESPONSIVE HEADER
+   ================================= */
+
+@media (max-width: 1000px) {
+
+  /* Actions container */
+  .jc-header-actions {
+    display: flex !important;
+    align-items: center;
+    padding-right: 25px !important;
+  }
+
+  /* Hide original header contents */
+  .jc-header-actions > p,
+  .jc-header-actions > .wp-block-buttons,
+  .jc-header-actions > .jc-search {
+    display: none !important;
+  }
+
+  /* Hide existing navigation */
+  .wp-block-navigation {
+    display: none !important;
+  }
+
+  /* Header logos */
+  .jc-header-logo {
+    display: flex;
+    width: 224px;
+    flex: 0 0 224px;
+  }
+
+  /* Hamburger */
+  .jc-hamburger {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-self: center;
+    width: 30px;
+    height: 22px;
+    margin: 0 25px;
+    cursor: pointer;
+  }
+
+  .jc-hamburger span {
+    display: block;
+    width: 30px;
+    height: 2px;
+    background: #244b45;
+  }
+}
+
+/* =================================
+   SMALL MOBILE HEADER
+   ================================= */
+
+@media (max-width: 400px) {
+
+  .jc-header {
+    padding-top: 32px !important;
+    padding-bottom: 12px !important;
+  }
+
+  /* Left-hand group containing both logos */
+  .wp-container-core-group-is-layout-8ee97f5a {
+    flex-shrink: 0 !important;
+  }
+
+  .jc-header-logo {
+    box-sizing: border-box;
+    width: 240px !important;
+    min-width: 240px !important;
+    flex: 0 0 240px !important;
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 10px;
+    overflow: visible !important;
+  }
+
+  /* Individual logo wrappers */
+  .jc-header-logo .jc-justice-net,
+  .jc-header-logo .jc-justice-connect {
+    box-sizing: border-box;
+    width: 100px !important;
+    min-width: 100px !important;
+    flex: 0 0 100px !important;
+    margin: 0;
+    overflow: visible !important;
+  }
+
+  /* Individual SVGs */
+  .jc-header-logo .jc-justice-net img,
+  .jc-header-logo .jc-justice-connect img {
+    display: block;
+    width: 100px !important;
+    height: 40px !important;
+    object-fit: contain;
+  }
+
+  /* Actions group */
+  .jc-header-actions {
+    flex: 0 1 auto !important;
+    min-width: 0 !important;
+    width: auto;
+    padding-right: 20px !important;
+    margin-left: auto;
+  }
+
+  /* Hamburger */
+  .jc-hamburger {
+    flex-shrink: 0;
+    margin: 0 5px;
+  }
+}
